@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140" width="340" height="140" role="img" aria-label="云泰IP 深色版">
+  <defs>
+    <linearGradient id="ytipGradDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="22" width="96" height="96" rx="26" fill="url(#ytipGradDark)"/>
+  <rect x="0.75" y="22.75" width="94.5" height="94.5" rx="25.5" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M33 44 L48 66 L48 84"/>
+    <path d="M48 66 L63 44"/>
+  </g>
+  <circle cx="48" cy="92" r="5" fill="#FFFFFF"/>
+
+  <text x="122" y="78" fill="#F8FAFC"
+        font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="54" font-weight="800" letter-spacing="2"
+        textLength="180" lengthAdjust="spacingAndGlyphs">YTIP</text>
+
+  <text x="124" y="106" fill="#94A3B8"
+        font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif"
+        font-size="14" font-weight="500" letter-spacing="4"
+        textLength="176" lengthAdjust="spacingAndGlyphs">云泰IP · 代理网络</text>
+</svg>

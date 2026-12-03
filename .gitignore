@@ -1,0 +1,15 @@
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 临时文件与本地备份
+_tmp*
+*.bak
+*.log
+_backup*/
+
+# 依赖（本项目为纯静态，一般不会产生）
+node_modules/
