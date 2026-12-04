@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="noindex,follow">
+<title>页面不存在 - 云泰IP导航</title>
+<link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+  color:#1e293b;background:linear-gradient(180deg,#eaf1fe 0%,#f8fafc 60%);
+}
+.card{
+  width:100%;max-width:520px;text-align:center;background:#fff;border:1px solid #e2e8f0;
+  border-radius:20px;padding:44px 32px 38px;box-shadow:0 20px 50px -12px rgba(15,23,42,.15);
+}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin-bottom:26px}
+.logo svg{width:38px;height:38px;display:block}
+.logo span{font-size:21px;font-weight:800;color:#2563eb;letter-spacing:.5px}
+.code{font-size:64px;font-weight:800;line-height:1;letter-spacing:-2px;
+  background:linear-gradient(135deg,#3d79e5,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:20px;font-weight:700;margin:16px 0 10px}
+p{font-size:14px;line-height:1.75;color:#64748b}
+p strong{color:#1e293b}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:10px;font-size:14px;font-weight:600;
+  text-decoration:none;transition:.2s ease;
+}
+.btn-primary{background:#3d79e5;color:#fff;box-shadow:0 8px 18px -8px rgba(61,121,229,.7)}
+.btn-primary:hover{background:#2f63c0}
+.btn-ghost{background:#f1f5f9;color:#475569}
+.btn-ghost:hover{background:#e2e8f0}
+.tip{margin-top:22px;font-size:12px;color:#94a3b8}
+@media (max-width:480px){
+  .card{padding:34px 20px 30px;border-radius:16px}
+  .code{font-size:52px}
+  .actions{flex-direction:column}
+  .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <a class="logo" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="云泰IP 图标">  <defs>    <linearGradient id="ytipMarkGrad" x1="0" y1="0" x2="1" y2="1">      <stop offset="0" stop-color="#3B82F6"/>      <stop offset="0.5" stop-color="#2563EB"/>      <stop offset="1" stop-color="#06B6D4"/>    </linearGradient>  </defs>  <rect x="0" y="0" width="96" height="96" rx="26" fill="url(#ytipMarkGrad)"/>  <rect x="0.75" y="0.75" width="94.5" height="94.5" rx="25.5" fill="none"        stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">    <path d="M33 22 L48 44 L48 62"/>    <path d="M48 44 L63 22"/>  </g>  <circle cx="48" cy="70" r="5" fill="#FFFFFF"/></svg><span>云泰IP</span></a>
+  <div class="code">404</div>
+  <h1>这个页面走丢了</h1>
+  <p>你访问的地址不存在或已经调整。<br>可能是旧版链接（如 <strong>tutorials.html</strong>），相关内容已整合进首页。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="/">返回首页</a>
+    <a class="btn btn-ghost" href="/#platforms">浏览代理IP平台</a>
+  </div>
+  <p class="tip"><span id="cd">3</span> 秒后自动返回首页</p>
+</div>
+<script>
+(function(){
+  var isGh = /\.github\.io$/i.test(location.hostname);
+  var base = isGh ? '/' + (location.pathname.split('/')[1] || '') + '/' : '/';
+  var left = 3, el = document.getElementById('cd');
+  var timer = setInterval(function(){
+    left--;
+    if(el){ el.textContent = left; }
+    if(left <= 0){
+      clearInterval(timer);
+      location.replace(base);
+    }
+  }, 1000);
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a');
+    if(a){ clearInterval(timer); }
+  });
+})();
+</script>
+</body>
+</html>
